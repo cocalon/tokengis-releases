@@ -90,6 +90,12 @@ SOUTHGIS_INSTANCE_ID=i-bp1xxxxxxxx                     # 云实例 ID（重建�
 
 ---
 
+## 在线文档
+
+- **API 参考**（约 1000 个接口，按领域分组，可搜索）：<https://cocalon.github.io/tokengis-releases/api-reference.html>
+
+---
+
 ## 支持
 
 - 产品 / 下载 / 更新服务：<https://www.tokengis.com>
