@@ -10,10 +10,10 @@ TokenGIS 是纯自研的 GIS 算子库（Python），覆盖**数据读写、空�
 
 | 平台 | 文件 | 大小 |
 |---|---|---|
-| **Windows x64** | `tokengis-1.1.1-cp311-abi3-win_amd64.whl` | 17.5 MB |
-| **macOS arm64**（Apple Silicon） | `tokengis-1.1.1-cp311-abi3-macosx_11_0_arm64.whl` | 14.8 MB |
-| **Linux x86_64** | `tokengis-1.1.1-cp311-abi3-manylinux_2_28_x86_64.whl` | 16.2 MB |
-| **Linux aarch64**（飞腾/鲲鹏） | `tokengis-1.1.1-cp311-abi3-manylinux_2_28_aarch64.whl` | 15.2 MB |
+| **Windows x64** | `tokengis-1.1.2-cp311-abi3-win_amd64.whl` | 17.5 MB |
+| **macOS arm64**（Apple Silicon） | `tokengis-1.1.2-cp311-abi3-macosx_11_0_arm64.whl` | 14.8 MB |
+| **Linux x86_64** | `tokengis-1.1.2-cp311-abi3-manylinux_2_28_x86_64.whl` | 16.2 MB |
+| **Linux aarch64**（飞腾/鲲鹏） | `tokengis-1.1.2-cp311-abi3-manylinux_2_28_aarch64.whl` | 15.2 MB |
 
 Python 3.11 / 3.12 / 3.13 通用（`cp311-abi3`）。Linux 包基准 glibc 2.28
 ⇒ 覆盖麒麟 V10 SP1+ / 统信 UOS 20 / Ubuntu 20.04+ / CentOS 8+。
@@ -27,14 +27,14 @@ Python 3.11 / 3.12 / 3.13 通用（`cp311-abi3`）。Linux 包基准 glibc 2.28
 ## 安装
 
 ```bash
-pip install tokengis-1.1.1-cp311-abi3-win_amd64.whl
+pip install tokengis-1.1.2-cp311-abi3-win_amd64.whl
 ```
 
 验证：
 
 ```python
 import tokengis
-print(tokengis.__version__)          # 1.1.1
+print(tokengis.__version__)          # 1.1.2
 from tokengis import crs
 print(crs.to_wkt('EPSG:2363')[:40])
 ```
